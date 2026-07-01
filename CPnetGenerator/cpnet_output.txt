@@ -1,0 +1,51 @@
+VAR x1 : 0,1
+VAR x2 : 0,1
+VAR x3 : 0,1
+VAR x4 : 0,1
+VAR x5 : 0,1
+VAR x6 : 0,1
+VAR x7 : 0,1
+VAR x8 : 0,1
+VAR x9 : 0,1
+VAR x10 : 0,1
+
+PREF x1 : TRUE : 1 > 0
+
+PREF x2 : x6=0 : 0 > 1
+PREF x2 : x6=1 : 1 > 0
+
+PREF x3 : x8=0 : 0 > 1
+PREF x3 : x8=1 : 1 > 0
+
+PREF x4 : x10=0, x7=0 : 0 > 1
+PREF x4 : x10=0, x7=1 : 1 > 0
+PREF x4 : x10=1, x7=0 : 1 > 0
+PREF x4 : x10=1, x7=1 : 0 > 1
+
+PREF x5 : x9=0, x8=0, x3=0 : 1 > 0
+PREF x5 : x9=0, x8=0, x3=1 : 1 > 0
+PREF x5 : x9=0, x8=1, x3=0 : 0 > 1
+PREF x5 : x9=0, x8=1, x3=1 : 1 > 0
+PREF x5 : x9=1, x8=0, x3=0 : 1 > 0
+PREF x5 : x9=1, x8=0, x3=1 : 0 > 1
+PREF x5 : x9=1, x8=1, x3=0 : 0 > 1
+PREF x5 : x9=1, x8=1, x3=1 : 0 > 1
+
+PREF x6 : x7=0, x9=0, x3=0 : 0 > 1
+PREF x6 : x7=0, x9=0, x3=1 : 1 > 0
+PREF x6 : x7=0, x9=1, x3=0 : 0 > 1
+PREF x6 : x7=0, x9=1, x3=1 : 0 > 1
+PREF x6 : x7=1, x9=0, x3=0 : 1 > 0
+PREF x6 : x7=1, x9=0, x3=1 : 1 > 0
+PREF x6 : x7=1, x9=1, x3=0 : 0 > 1
+PREF x6 : x7=1, x9=1, x3=1 : 1 > 0
+
+PREF x7 : x8=0 : 1 > 0
+PREF x7 : x8=1 : 0 > 1
+
+PREF x8 : TRUE : 1 > 0
+
+PREF x9 : TRUE : 1 > 0
+
+PREF x10 : TRUE : 1 > 0
+

@@ -1,0 +1,6 @@
+VAR Y : 0,1
+VAR X : 0,1,2
+
+PREF Y : TRUE : 1 > 0
+PREF X : Y=0 : 0 > 1 > 2
+PREF X : Y=1 : 2 > 1 > 0

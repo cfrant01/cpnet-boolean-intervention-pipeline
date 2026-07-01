@@ -1,0 +1,21 @@
+VAR x1 : 0,1
+VAR x2 : 0,1
+VAR x3 : 0,1
+VAR x4 : 0,1
+VAR x5 : 0,1
+
+PREF x1 : x5=0 : 0 > 1
+PREF x1 : x5=1 : 1 > 0
+PREF x2 : x1=0, x5=0 : 1 > 0
+PREF x2 : x1=0, x5=1 : 1 > 0
+PREF x2 : x1=1, x5=0 : 1 > 0
+PREF x2 : x1=1, x5=1 : 0 > 1
+PREF x3 : x2=0, x4=0 : 0 > 1
+PREF x3 : x2=0, x4=1 : 0 > 1
+PREF x3 : x2=1, x4=0 : 1 > 0
+PREF x3 : x2=1, x4=1 : 0 > 1
+PREF x4 : x1=0, x2=0 : 1 > 0
+PREF x4 : x1=0, x2=1 : 0 > 1
+PREF x4 : x1=1, x2=0 : 1 > 0
+PREF x4 : x1=1, x2=1 : 1 > 0
+PREF x5 : TRUE : 1 > 0

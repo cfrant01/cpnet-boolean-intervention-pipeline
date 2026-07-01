@@ -1,0 +1,6 @@
+targets, factors
+Y_b0, (Y_b0 & !Y_c) | Y_c
+Y_c, !Y_b0 & (Y_c | !X_c)
+X_b0, (X_b0 & !X_c)
+X_b1, (X_b1 & !X_c) | (X_c & Y_b0)
+X_c, (!((!Y_b0 & (!X_b0 & !X_b1)) | (Y_b0 & (!X_b0 & X_b1)))) & (X_c | !Y_c)

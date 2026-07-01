@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+*.nfs*
+
+# Local/generated experiment outputs
+attractor_results.csv
+Rplots.pdf
+pipeline_outputs/_tools/
+pipeline_outputs/logs/
+pipeline_outputs/plots/*.png
+pipeline_outputs_test/
+pipeline_outputs_pdf_check/
+pipeline_outputs_simple_check/
+pipeline_outputs_timeout_check/
+
+# Local/generated plots from exploratory runs
+/plots/
+
+# Reference papers kept locally, not needed for running the code
+CP-nets A Tool for Representing and Reasoning with.pdf
+APPLICATIONS/*.pdf
+CPnetGenerator/*.pdf
+CPnetTObnet/*.pdf
+
+# Bundled third-party GenCPnet source; keep a link/reference in README instead
+CPnetGenerator/gencpnet_0.70/
+
+# Build artifacts from the bundled GenCPnet source tree
+CPnetGenerator/gencpnet_0.70/gencpnet_0.70/doc/*.aux
+CPnetGenerator/gencpnet_0.70/gencpnet_0.70/doc/*.bbl
+CPnetGenerator/gencpnet_0.70/gencpnet_0.70/doc/*.blg
+CPnetGenerator/gencpnet_0.70/gencpnet_0.70/doc/*.fdb_latexmk
+CPnetGenerator/gencpnet_0.70/gencpnet_0.70/doc/*.fls
+CPnetGenerator/gencpnet_0.70/gencpnet_0.70/doc/*.log
+CPnetGenerator/gencpnet_0.70/gencpnet_0.70/doc/*.out
+CPnetGenerator/gencpnet_0.70/gencpnet_0.70/doc/*~

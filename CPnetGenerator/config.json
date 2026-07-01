@@ -1,0 +1,8 @@
+{
+    "n": 10,
+    "c": 3,
+    "d": 2,
+    "acyclic": true,
+    "seed": null,
+    "output": "cpnet_output.txt"
+}
