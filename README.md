@@ -12,6 +12,24 @@ their attractors.
 4. Run attractor and intervention analysis with BoolNet in R.
 5. Produce CSV result files and PDF plots for each network.
 
+## Requirements
+
+- Python 3
+- R
+- R packages: `BoolNet`, `ggplot2`
+
+Install the required R packages with:
+
+```powershell
+Rscript requirements.R
+```
+
+On Windows, if `Rscript` is not on `PATH`, use the full path, for example:
+
+```powershell
+& "C:\Program Files\R\R-4.3.2\bin\Rscript.exe" requirements.R
+```
+
 ## Main Script
 
 Run the full pipeline with:
